@@ -33,7 +33,7 @@ export function LoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 to-blue-50 px-4">
+    <div className="access-layout"><section className="access-intro"><span>Maintenance operations</span><h2>Plan work around equipment risk.</h2><p>Review sensor alerts, check asset history and schedule a work order from one place.</p></section>
       <div className="w-full max-w-sm">
         <div className="mb-6 flex items-center justify-center gap-2">
           <img src="/favicon.svg" alt="" className="size-9" />
