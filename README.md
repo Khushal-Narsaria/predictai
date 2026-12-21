@@ -1,4 +1,8 @@
-# PredictAI: predictive maintenance platform
+# PredictAI · Predictive maintenance
+
+[Quick start](#quick-start) · [What it does](#what-it-does) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Start with the asset timeline, inspect a failure-risk estimate, then follow the resulting work order from manager approval to technician review.
 
 PredictAI is a full-stack platform for industrial asset maintenance.
 - **Telemetry and models.** It ingests sensor telemetry and scores each reading with machine-learning models:
